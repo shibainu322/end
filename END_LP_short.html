@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>END — 今日は、ここで区切る。</title>
+  <meta name="description" content="今日は、ここで区切る。夜の判断に区切りをつける。" />
+  <style>
+    :root { --bg:#0b0e14; --fg:#e8edf7; --muted:#aab6d6; --card:#101624; --line:#1f2a44; }
+    html,body{height:100%}
+    body{
+      margin:0; background:var(--bg); color:var(--fg);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;
+      -webkit-font-smoothing:antialiased; line-height:1.55;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .wrap{width:min(680px,92vw); padding:28px 18px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid var(--line); border-radius:18px;
+      padding:26px 22px;
+      box-shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    h1{margin:0 0 12px; font-size:34px; letter-spacing:.02em}
+    .sub{color:var(--muted); margin:0 0 18px; font-size:15px}
+    .cta{
+      display:inline-block; text-decoration:none;
+      border:1px solid rgba(255,255,255,.28); color:var(--fg);
+      padding:12px 16px; border-radius:14px; font-weight:600;
+      backdrop-filter: blur(6px);
+    }
+    .cta:active{transform:translateY(1px)}
+    .sp{height:18px}
+    .p{margin:0 0 10px; color:var(--fg); font-size:16px}
+    .muted{color:var(--muted); font-size:14px}
+    .quote{
+      margin:14px 0 14px; padding:14px 14px;
+      border-left:3px solid rgba(255,255,255,.35);
+      background:rgba(255,255,255,.03);
+      border-radius:10px;
+      font-weight:700;
+    }
+    .foot{margin-top:14px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
+    .links{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .ghost{
+      display:inline-block; text-decoration:none; color:var(--muted);
+      border:1px solid rgba(255,255,255,.18);
+      padding:10px 14px; border-radius:14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" role="region" aria-label="END ランディングページ（短縮版）">
+      <h1>END</h1>
+      <p class="p" style="font-size:20px; font-weight:700;">今日は、ここで区切る。</p>
+
+      <!-- CTA: 後でここを「判定ページURL」に差し替える -->
+      <div class="sp"></div>
+      <a class="cta" href="#try">今夜、区切る（無料）</a>
+
+      <div class="sp"></div>
+      <p class="sub">夜になると、決めきれないことが残る人へ。</p>
+
+      <p class="p">ENDは、今日の判断に区切りをつけます。<br>正解は出しません。</p>
+      <p class="p">質問に答えるだけ。結果は一行。</p>
+
+      <div class="quote">今日は、ここで区切りました。</div>
+
+      <p class="p">そのあとは、考えない時間に入ります。</p>
+
+      <div class="links" id="try">
+        <!-- 後で「音」のURLに差し替え -->
+        <a class="ghost" href="#sound">音に任せる</a>
+        <a class="ghost" href="#try">今夜、区切る</a>
+      </div>
+
+      <div class="foot">
+        登録不要 / 1日1回 / 記録しません
+      </div>
+
+      <p class="muted" id="sound" style="margin-top:12px;">
+        ※ このHTMLはデモです。リンク先は後で差し替えて使えます。
+      </p>
+    </section>
+  </main>
+</body>
+</html>
